@@ -2,7 +2,7 @@ On Windows, do not run python programs inside of the Git Bash terminal.
 The recommended way to run pygloves is from in the Windows Terminal, which can be [downloaded from the Microsoft Store](https://www.microsoft.com/en-gb/p/windows-terminal/).  
 
 ### Serial Exceptions
-Windows only lets one program access the COM ports at a time, make sure you have all over programs that read from serial, **especially the Arduino Serial Monitor and Cura closed.
+Windows only lets one program access the COM ports at a time, make sure you have all over programs that read from serial, **especially the Arduino Serial Monitor and Cura closed.**
 
 ```
 raise SerialException("could not open port {!r}: {!r}".format(self.portstr, ctypes.WinError()))
