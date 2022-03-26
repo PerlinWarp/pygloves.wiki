@@ -2,6 +2,7 @@
 As the name suggests, pygloves consists entirely of Python scripts, which means you have to [download](https://www.python.org/downloads/) and install Python on your computer if you haven't already.
 * Make sure you have the `pip` and `add Python to environment/PATH` checkboxes ticked.
 
+
 ### Installing dependencies
 pygloves depends on several packages to work.
 The easiest way of installing them is via pip:
