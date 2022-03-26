@@ -1,0 +1,2 @@
+On Windows, do not run python programs inside of the Git Bash terminal.  
+The recommended way to run pygloves is from in the Windows Terminal, which can be [downloaded from the Microsoft Store](https://www.microsoft.com/en-gb/p/windows-terminal/).  
