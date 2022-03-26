@@ -36,3 +36,6 @@ Save the changes and run `lerp_finger_from_serial.py`. You should now see a visu
 
 ### Usage with Myo
 (TODO)
+
+
+## If you run into issues, check the [Troubleshooting page](https://github.com/PerlinWarp/pygloves/wiki/Troubleshooting)
