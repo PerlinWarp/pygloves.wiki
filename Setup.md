@@ -15,7 +15,7 @@ pip install matplotlib
 ```
 pip install pyserial
 ```
-* ***For usage with the Myo armband, you also need the following:** 
+* **For usage with the Myo armband, you also need the following:** 
 ```
 pip install pyomyo
 ```
